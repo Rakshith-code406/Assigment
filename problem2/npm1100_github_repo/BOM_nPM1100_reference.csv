@@ -1,0 +1,18 @@
+Designator,Qty,Part Number
+U1,1,NPM1100-QDAA-R (LCSC C5816773 / DigiKey 4823-NPM1100-QDAA-RTR-ND)
+L1,1,CKCS4030-2.2uH/M (LCSC C354584) 2.2uH power inductor
+C1,1,Murata GRM21BR60J106KE19L (LCSC C77070) 10uF 6.3V X5R 0805
+C2,1,Samsung CL21A106KQQNNNE (LCSC C346215) 10uF 6.3V X5R 0805 (alternative)
+C3,1,100nF 0402 decoupling (LCSC example C29936)
+R_ICHG,1,1.5k 0805 resistor (sets 200mA charge limit) (LCSC example R_0805_1.5K)
+R_LED1,1,330R 0805 resistor (Power LED) (LCSC example R_0805_330R)
+R_LED2,2,330R 0805 resistor (CHG and ERR LEDs) (LCSC example R_0805_330R)
+LED_PWR,1,Green LED SMD 0805 (LCSC example)
+LED_CHG,1,Red LED SMD 0805 (LCSC example)
+LED_ERR,1,Red LED SMD 0805 (LCSC example)
+J1,1,"2-pin SMD power input header, 2.54mm pitch (LCSC C668622 or similar)"
+J2,1,2-pin SMD battery connector / JST-PH compatible (LCSC example)
+HTR_NTC,1,10k NTC thermistor (optional for battery thermal protection) (LCSC example)
+R_DIV_TOP,1,100k 0805 resistor (battery voltage divider top) (LCSC example)
+R_DIV_BOT,1,220k 0805 resistor (battery voltage divider bottom) (LCSC example)
+PAD1,2,"Test pads / exposed pads for VOUTB, VBAT, GND (solderable)"
